@@ -35,7 +35,7 @@ LeetSmith is a lightweight Chrome Extension (Manifest V3) that detects your acce
 ## 🚀 Getting Started
 
 ### 1. Install the Extension
-1. Clone this repo: `git clone https://github.com/kymahns/LeetSmith.git`
+1. Clone this repo: `git clone https://github.com/namxz/LeetSmith.git`
 2. Open `chrome://extensions/` in Chrome
 3. Enable **Developer Mode** (top right)
 4. Click **Load unpacked** and select the `LeetSmith` folder
@@ -99,4 +99,4 @@ MIT — see [LICENSE](LICENSE) for details.
 
 ---
 
-*Engineered with 🔥 by [kymahns](https://github.com/kymahns)*
+*Engineered with 🔥 by [namxz](https://github.com/namxz)*
